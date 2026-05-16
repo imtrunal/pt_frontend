@@ -1,0 +1,28 @@
+.badges-page {}
+.card { background: white; border-radius: 14px; padding: 20px; border: 1px solid var(--border); }
+.card-header { font-size: 14px; font-weight: 600; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; }
+.card-header span { font-size: 11px; color: var(--muted); font-weight: 400; }
+.badges-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.badge-card { border-radius: 12px; padding: 16px 12px; text-align: center; border: 1px solid var(--border); background: var(--surface2); transition: all 0.2s; }
+.badge-card.earned { background: linear-gradient(135deg,rgba(108,99,255,0.06),rgba(72,187,120,0.06)); border-color: rgba(108,99,255,0.2); }
+.badge-card.reachable { border-color: rgba(108,99,255,0.15); }
+.badge-emoji { font-size: 26px; margin-bottom: 8px; }
+.badge-day { font-size: 12px; font-weight: 700; color: var(--text); }
+.badge-name { font-size: 11px; font-weight: 600; color: var(--accent); margin-top: 2px; }
+.badge-desc { font-size: 10px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
+.badge-date { font-size: 10px; color: #48bb78; margin-top: 6px; font-weight: 500; }
+.badge-progress { font-size: 10px; color: var(--muted); margin-top: 6px; }
+.tiers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.tier-card-item { border-radius: 12px; padding: 20px 16px; border: 1px solid var(--border); background: var(--surface2); position: relative; }
+.tier-card-item.achieved { background: linear-gradient(135deg,rgba(108,99,255,0.06),rgba(72,187,120,0.06)); border-color: rgba(108,99,255,0.2); }
+.tier-icon { font-size: 32px; margin-bottom: 10px; }
+.tier-name-text { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
+.tier-desc { font-size: 12px; color: var(--muted); margin-bottom: 12px; line-height: 1.5; }
+.tier-status { font-size: 12px; font-weight: 600; color: var(--muted); }
+.tier-status.achieved { color: #48bb78; }
+.tier-achieved-badge { display: inline-block; font-size: 11px; font-weight: 600; padding: 3px 10px; border-radius: 20px; margin-top: 8px; }
+.howit-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.howit-card { padding: 16px; border-radius: 10px; background: var(--surface2); border: 1px solid var(--border); }
+.howit-icon { font-size: 24px; margin-bottom: 8px; }
+.howit-title { font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+.howit-desc { font-size: 12px; color: var(--muted); line-height: 1.5; }
